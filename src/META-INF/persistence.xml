@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.2" xmlns="http://xmlns.jcp.org/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence           http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
+  <persistence-unit name="GestSallePU" transaction-type="RESOURCE_LOCAL">
+    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+    <class>entites.TypeRelationPersonneStructure</class>
+    <class>entites.Personne</class>
+    <class>entites.Titre</class>
+    <class>entites.RelationPersonneStructure</class>
+    <class>entites.Grade</class>
+    <class>entites.TypeAction</class>
+    <class>entites.Structure</class>
+    <class>entites.Equipement</class>
+    <class>entites.Reservation</class>
+    <class>entites.Utilisateur</class>
+    <class>entites.ActionPersonneStructure</class>
+    <class>entites.Role</class>
+    <class>entites.SalleEquipement</class>
+    <class>entites.Salle</class>
+    <class>entities.Utilisateur</class>
+    <class>entities.Role</class>
+    <class>entities.Grade</class>
+    <class>entities.Titre</class>
+    <class>entities.TypeRelationPersonneStructure</class>
+    <class>entities.Reservation</class>
+    <class>entities.RelationPersonneStructure</class>
+    <class>entities.ActionPersonneStructure</class>
+    <class>entities.SalleEquipement</class>
+    <class>entities.Personne</class>
+    <class>entities.Salle</class>
+    <class>entities.TypeAction</class>
+    <class>entities.Structure</class>
+    <class>entities.Equipement</class>
+    <class>entities.Titre_1</class>
+    <properties>
+      <property name="javax.persistence.jdbc.url" value="jdbc:postgresql://localhost:5433/gestsalle"/>
+      <property name="javax.persistence.jdbc.user" value="audias"/>
+      <property name="javax.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+      <property name="javax.persistence.jdbc.password" value="audias"/>
+    </properties>
+  </persistence-unit>
+</persistence>
